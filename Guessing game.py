@@ -1,4 +1,6 @@
 import random
+import utils.transport
+import utils.session
 random_num = random.randrange(1, 10)
 
 while True:
